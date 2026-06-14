@@ -1,24 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SignUp form</title>
 </head>
+
 <body>
     <div>
         <div></div>
-        <div>Photo by <a href="https://unsplash.com/@haliewestphoto">Halie West</a> on <a href="https://unsplash.com/photos/25xggax4bSA">Unsplash</a></div>
+        <div>Photo by <a href="https://unsplash.com/@haliewestphoto">Halie West</a> on <a
+                href="https://unsplash.com/photos/25xggax4bSA">Unsplash</a></div>
     </div>
     <div>
         <p>This is not a real online service! You know you need something
-like this in your life to help you realize your deepest dreams.
-Sign up now to get started.</p>
-<p>You know you want to.</p>
-<form action=""></form>
-<button>Create Account</button>
-<p>Already have an account? <a href="www.google.com">Log in</a></p>
+            like this in your life to help you realize your deepest dreams.
+            Sign up now to get started.</p>
+        <p>You know you want to.</p>
+        <form>
+            <fieldset>
+                <legend>Let's do this!</legend>
+                <div>
+                    <label for="firstName">FIRST NAME</label>
+                    <input type="text" id="firstName">
+                    <label for="lastName">LAST NAME</label>
+                    <input type="text" id="lastName">
+                </div>
+                <div>
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email">
+                    <label for="phoneNumber">PHONE NUMBER</label>
+                    <input type="tel" id="phoneNumber">
+                </div>
+                <div>
+                    <label for="password">password</label>
+                    <input type="password" id="password">
+                    <label for="cnfPassword">CONFIRM PASSWORD</label>
+                    <input type="password" id="cnfPassword">
+                </div>
+            </fieldset>
+
+        </form>
+        <button>Create Account</button>
+        <p>Already have an account? <a href="www.google.com">Log in</a></p>
     </div>
-    
+
 </body>
+
 </html>
