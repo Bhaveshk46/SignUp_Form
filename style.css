@@ -1,6 +1,6 @@
+
+
 @font-face{
-    font-family: norse;
-    src: url(font/Norse.otf);
     font-family: norseBold;
     src: url(font/Norsebold.otf);
 }
@@ -10,16 +10,19 @@ p{
 }
 body{
     display: flex;
-   
-    gap: 500px;
+   font-family: sans-serif,'Times New Roman', Times, serif;
+    
     
     height: 100vh;
     margin: 0px;
 
+    background-color: whitesmoke;
+
+
 }
 
 .rightPart{
-    width: 430px;
+    flex: 1;
 }
 
 .logoText{
@@ -68,6 +71,110 @@ body{
 .credits a{
     color: white;
 }
+
 a {
     text-decoration-thickness: 1px;
+}
+
+.column1{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.column2{
+    display: flex;
+    flex-direction: column;
+}
+
+fieldset{
+    display: flex;
+    gap: 50px;
+}
+input{
+    margin-bottom: 20px;
+}
+
+legend{
+    padding-top: 30px;
+}
+
+#content{
+    display: flex;
+    gap: 60px;
+}
+
+form{
+    font-family: sans-serif,'Times New Roman', Times, serif;
+    box-shadow: 0 6px 4px rgba(0, 0, 0, 0.1);
+    padding-left: 30px;
+    padding-bottom: 10px;
+    background-color: white;
+    margin-top: 250px;
+}
+
+legend{
+    padding-bottom: 20px;
+    font-weight: bold;
+    padding-top: 15px;
+}
+
+label{
+    font-size: x-small;
+    font-weight: 550;
+    color: rgb(75, 75, 75);
+}
+
+input{
+    border:  1px solid gainsboro;
+    border-radius: 4px;
+}
+
+input:focus{
+    border: 1px solid blue;
+    outline:none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#password:user-invalid{
+    border-color: red;
+}
+
+#cnfPassword:user-invalid{
+    border-color: red;
+}
+
+button{
+    background-color: #596D48;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 7px;
+    border: none;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.rightPart a:link{
+    color:#596D48;
+    text-decoration: none;
+}
+
+.rightPart p{
+    font-weight: bold;
+}
+
+.loginLink{
+    margin-left: 30px;
+    margin-top: 30px;
+    font-size: small;
+}
+
+.info{
+    position: absolute;
+    top: 110px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 500px;
+    margin-left: 30px;
 }
